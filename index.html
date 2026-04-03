@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>Avanca Tech Game Store — Demo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrossel de Games</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+  <div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+      <div class="vw-plugin-top-wrapper"></div>
+    </div>
+  </div>
+  <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+  <script>
+    new window.VLibras.Widget('https://vlibras.gov.br/app');
+  </script>
+
+<body>
+  <div id="app">
+    <header class="site-header">
+      <div class="brand">
+        <div class="logo"><script>A.T</script></div>
+        <div class="brand-text">
+          <div class="title">AvancaTech</div>
+          <div class="subtitle">Game Store</div>
+        </div>
+      </div>
+
+      <div class="search">
+        <input id="searchInput" placeholder="Pesquisar jogos, hardware, periféricos..." />
+        <div id="searchAuto" class="autocomplete hidden"></div>
+      </div>
+
+      <nav class="menu">
+        <button class="menu-btn">Jogos</button>
+        <button class="menu-btn">Hardware</button>
+        <button class="menu-btn">Periféricos</button>
+        <button class="menu-btn">Ofertas</button>
+      </nav>
+
+      <div class="icons">
+        <button id="profileBtn" aria-label="Perfil">👤</button>
+        <button id="cartBtn" aria-label="Carrinho" class="cart-btn">
+          🛒 <span id="cartCount" class="count hidden">0</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="main">
+      <section class="hero">
+        <div class="carousel" id="carousel">
+          <!-- slides injected by JS -->
+        </div>
+          <div class="carousel-container">
+        <div class="carousel-track">
+            <div class="carousel-item">
+                <img src="./img/imag 01.webp" alt="Game 1">
+                <div class="caption">Elden Ring</div>
+            </div>
+            <div class="carousel-item">
+                <img src="./img/imag 02.webp" alt="Game 2">
+                <div class="caption">Cyberpunk 2077</div>
+            </div>
+            <div class="carousel-item">
+                <img src="./img/imag 03.webp" alt="Game 3">
+                <div class="caption">God of War</div>
+            </div>
+        <div class="hero-controls">
+          <button id="prevSlide">‹</button>
+          <button id="nextSlide">›</button>
+        </div>
+      </section>
+
+      <section class="quick-filters">
+        <button class="filter">Placas de Vídeo</button>
+        <button class="filter">Consoles</button>
+        <button class="filter">Keyboards RGB</button>
+      </section>
+
+      <section class="products">
+        <div class="products-grid" id="productsGrid">
+          <!-- product cards injected by JS -->
+        </div>
+
+        <aside class="cart-panel hidden" id="cartPanel" aria-hidden="true">
+          <h3>Carrinho</h3>
+          <div id="cartItems"></div>
+          <div class="cart-summary">
+            <div id="cartSubtotal">Subtotal: R$ 0,00</div>
+            <div class="free-shipping">
+              <div id="missingFree">Faltam R$ 50 para Frete Grátis!</div>
+              <div class="progress">
+                <div id="progressBar" class="progress-bar"></div>
+              </div>
+            </div>
+            <button id="checkoutBtn" class="cta">Finalizar Compra</button>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <div id="floatingShipping" class="shipping-widget hidden">
+      <h4>Calcule o frete</h4>
+      <input id="cepInput" placeholder="Digite o CEP (ex: 01001-000)" />
+      <button id="calcFrete" class="small-cta">Calcular frete</button>
+      <div id="freteResults"></div>
+    </div>
+
+    <template id="productCardTpl">
+      <article class="card">
+        <div class="card-media">
+          <img src="" alt="" />
+          <span class="badge"></span>
+        </div>
+        <div class="card-body">
+          <h4 class="card-title"></h4>
+          <div class="price">
+            <span class="old-price"></span>
+            <span class="new-price"></span>
+          </div>
+          <div class="card-actions">
+            <button class="buy cta">Compre Agora</button>
+            <button class="frete small-cta">Calcular Frete</button>
+          </div>
+        </div>
+      </article>
+    </template>
+
+  </div>
+
+  <div class="carousel-container">
+        <div class="carousel-track">
+            <div class="carousel-item">
+                <img src="./img/imag 01.webp" alt="Game 1">
+                <div class="caption">Elden Ring</div>
+            </div>
+            <div class="carousel-item">
+                <img src="./img/imag 02.webp" alt="Game 2">
+                <div class="caption">Cyberpunk 2077</div>
+            </div>
+            <div class="carousel-item">
+                <img src="./img/imag 03.webp" alt="Game 3">
+                <div class="caption">God of War</div>
+            </div>
+            
+                </div>
+    </div>
+
+  <script src="data/products.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

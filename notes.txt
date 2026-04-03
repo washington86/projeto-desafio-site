@@ -1,0 +1,4 @@
+Instruções rápidas:
+- Arquivos principais: index.html, styles.css, app.js, data/products.js
+- Integrações reais (frete, pagamento, inventário) devem substituir as funções mockCalculateFreight() e alert() do demo.
+- Recomendações: migrar para React/Next + Tailwind para maior escalabilidade; usar Melhor Envio / Correios para cálculo de frete em produção.
